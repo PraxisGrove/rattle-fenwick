@@ -1,0 +1,6 @@
+{
+  "name": "rattle_fenwick_formal",
+  "mounts": {
+    "std": "../.antt-std"
+  }
+}
